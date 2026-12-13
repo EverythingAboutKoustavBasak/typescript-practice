@@ -1,0 +1,28 @@
+# TypeScript Practice
+
+Daily TypeScript practice: hands-on examples of core concepts, from variables and types to advanced patterns, written with clear notes.
+
+Each folder holds one day of practice: a topic, working code and notes in the comments.
+
+## Progress
+
+| Day | Topic | File |
+|-----|-------|------|
+| 01 | Hello World | [day_01/first.ts](day_01/first.ts) |
+| 02 | Variables: `var`, `let`, `const`, scope, hoisting | [day_02/variablesDemo.ts](day_02/variablesDemo.ts) |
+
+## Running the code
+
+You need [Node.js](https://nodejs.org/) and [TypeScript](https://www.typescriptlang.org/).
+
+Run a file (Node.js 22.18 or later runs `.ts` files directly):
+
+```bash
+node day_02/variablesDemo.ts
+```
+
+Check a file for type errors without running it:
+
+```bash
+tsc --noEmit day_02/variablesDemo.ts
+```
