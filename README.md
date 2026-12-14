@@ -11,6 +11,7 @@ Each folder holds one day of practice: a topic, working code and notes in the co
 | 01 | Hello World | [first.ts](day_01/first.ts) | — |
 | 02 | Variables: `var`, `let`, `const`, scope, hoisting | [variablesDemo.ts](day_02/variablesDemo.ts) | [Day 2 Quiz](day_02/Day2-Quiz.pdf) |
 | 03 | Data types: primitive types, `any`, union, `void`; static typing and type safety | [data-types-demo.ts](day_03/data-types-demo.ts) · [script.ts](day_03/script.ts) | — |
+| 04 | Operators: arithmetic, assignment, relational, `==` vs `===`, logical, increment/decrement, ternary | [operators-demo.ts](day_04/operators-demo.ts) · [Increment-decrement-operators.ts](day_04/Increment-decrement-operators.ts) · [ternary-operator.ts](day_04/ternary-operator.ts) | [Day 4 Quiz](day_04/Day4-Quiz%2Bon%2BDataTypes%2B%26%2BOperators.pdf) |
 
 ## Running the code
 
