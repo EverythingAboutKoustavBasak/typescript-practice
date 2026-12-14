@@ -125,7 +125,7 @@ console.log(planet);
 //const  - Re-assignment Not allowed (Only constants allowed- cannot change the value)
 
 // Example 1: var allows re-assignment
-var age = 25;
+var age01 = 25;
 age = 30; // Allowed
 console.log(age); // 30
 
