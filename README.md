@@ -10,6 +10,7 @@ Each folder holds one day of practice: a topic, working code and notes in the co
 |-----|-------|------|------|
 | 01 | Hello World | [first.ts](day_01/first.ts) | — |
 | 02 | Variables: `var`, `let`, `const`, scope, hoisting | [variablesDemo.ts](day_02/variablesDemo.ts) | [Day 2 Quiz](day_02/Day2-Quiz.pdf) |
+| 03 | Data types: primitive types, `any`, union, `void`; static typing and type safety | [data-types-demo.ts](day_03/data-types-demo.ts) · [script.ts](day_03/script.ts) | — |
 
 ## Running the code
 
