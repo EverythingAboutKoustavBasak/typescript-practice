@@ -6,10 +6,10 @@ Each folder holds one day of practice: a topic, working code and notes in the co
 
 ## Progress
 
-| Day | Topic | File |
-|-----|-------|------|
-| 01 | Hello World | [day_01/first.ts](day_01/first.ts) |
-| 02 | Variables: `var`, `let`, `const`, scope, hoisting | [day_02/variablesDemo.ts](day_02/variablesDemo.ts) |
+| Day | Topic | Code | Quiz |
+|-----|-------|------|------|
+| 01 | Hello World | [first.ts](day_01/first.ts) | — |
+| 02 | Variables: `var`, `let`, `const`, scope, hoisting | [variablesDemo.ts](day_02/variablesDemo.ts) | [Day 2 Quiz](day_02/Day2-Quiz.pdf) |
 
 ## Running the code
 
