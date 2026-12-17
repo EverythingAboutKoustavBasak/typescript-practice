@@ -13,7 +13,8 @@ Each folder holds one day of practice: a topic, working code and notes in the co
 | 03 | Data types: primitive types, `any`, union, `void`; static typing and type safety | [data-types-demo.ts](day_03/data-types-demo.ts) · [script.ts](day_03/script.ts) | — |
 | 04 | Operators: arithmetic, assignment, relational, `==` vs `===`, logical, increment/decrement, ternary | [operators-demo.ts](day_04/operators-demo.ts) · [Increment-decrement-operators.ts](day_04/Increment-decrement-operators.ts) · [ternary-operator.ts](day_04/ternary-operator.ts) | [Day 4 Quiz](day_04/Day4-Quiz%2Bon%2BDataTypes%2B%26%2BOperators.pdf) |
 | 05 | Conditional statements: `if`, `if-else`, `else if`, `switch-case` | [conditional-statements.ts](day_05/conditional-statements.ts) | — |
-| 06 | Loops: `while`, `do-while`, `for`, `break` and `continue` | [while-loop.ts](day_06/while-loop.ts) · [do-while-loop.ts](day_06/do-while-loop.ts) · [for-loop.ts](day_06/for-loop.ts) · [break-continue.ts](day_06/break-continue.ts) | — |
+| 06 | Loops: `while`, `do-while`, `for`, `break` and `continue` | [while-loop.ts](day_06/while-loop.ts) · [do-while-loop.ts](day_06/do-while-loop.ts) · [for-loop.ts](day_06/for-loop.ts) · [break-continue.ts](day_06/break-continue.ts) · Lab: [problems](day_06/lab-assignments/Day6-Loops.pdf), [prob-1.ts](day_06/lab-assignments/prob-1.ts), [prob-2.ts](day_06/lab-assignments/prob-2.ts) | — |
+| 07 | Functions: named, anonymous and arrow; optional, default and rest parameters | [named-functions.ts](day_07/named-functions.ts) · [anonymous-functions.ts](day_07/anonymous-functions.ts) · [arrow-functions.ts](day_07/arrow-functions.ts) | [Day 7 Quiz](day_07/Day7-Quiz%2Bon%2BFunctions.pdf) |
 
 ## Running the code
 
