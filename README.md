@@ -17,6 +17,7 @@ Each folder holds one day of practice: a topic, working code and notes in the co
 | 07 | Functions: named, anonymous and arrow; optional, default and rest parameters | [named-functions.ts](day_07/named-functions.ts) · [anonymous-functions.ts](day_07/anonymous-functions.ts) · [arrow-functions.ts](day_07/arrow-functions.ts) | [Day 7 Quiz](day_07/Day7-Quiz%2Bon%2BFunctions.pdf) |
 | 08 | Callback functions and function overloading | [callback-functions.ts](day_08/callback-functions.ts) · [overloaded-functions.ts](day_08/overloaded-functions.ts) | — |
 | 09 | Arrays and tuples: `T[]` and `Array<T>`, looping with `for`, `for...in` and `for...of`, arrays in functions, arrays of tuples | [basic-array.ts](day_09/basic-array.ts) · [tuple.ts](day_09/tuple.ts) | — |
+| 10 | Array methods: `push`, `pop`, `shift`, `unshift`, `concat`, `slice`, `splice`, `indexOf`, `includes`, `toString` | [array-basic-methods.ts](day_10/array-basic-methods.ts) | — |
 
 ## Running the code
 
