@@ -16,6 +16,7 @@ Each folder holds one day of practice: a topic, working code and notes in the co
 | 06 | Loops: `while`, `do-while`, `for`, `break` and `continue` | [while-loop.ts](day_06/while-loop.ts) · [do-while-loop.ts](day_06/do-while-loop.ts) · [for-loop.ts](day_06/for-loop.ts) · [break-continue.ts](day_06/break-continue.ts) · Lab: [problems](day_06/lab-assignments/Day6-Loops.pdf), [prob-1.ts](day_06/lab-assignments/prob-1.ts), [prob-2.ts](day_06/lab-assignments/prob-2.ts) | — |
 | 07 | Functions: named, anonymous and arrow; optional, default and rest parameters | [named-functions.ts](day_07/named-functions.ts) · [anonymous-functions.ts](day_07/anonymous-functions.ts) · [arrow-functions.ts](day_07/arrow-functions.ts) | [Day 7 Quiz](day_07/Day7-Quiz%2Bon%2BFunctions.pdf) |
 | 08 | Callback functions and function overloading | [callback-functions.ts](day_08/callback-functions.ts) · [overloaded-functions.ts](day_08/overloaded-functions.ts) | — |
+| 09 | Arrays and tuples: `T[]` and `Array<T>`, looping with `for`, `for...in` and `for...of`, arrays in functions, arrays of tuples | [basic-array.ts](day_09/basic-array.ts) · [tuple.ts](day_09/tuple.ts) | — |
 
 ## Running the code
 
