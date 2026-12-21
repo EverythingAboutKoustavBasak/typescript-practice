@@ -18,6 +18,7 @@ Each folder holds one day of practice: a topic, working code and notes in the co
 | 08 | Callback functions and function overloading | [callback-functions.ts](day_08/callback-functions.ts) · [overloaded-functions.ts](day_08/overloaded-functions.ts) | — |
 | 09 | Arrays and tuples: `T[]` and `Array<T>`, looping with `for`, `for...in` and `for...of`, arrays in functions, arrays of tuples | [basic-array.ts](day_09/basic-array.ts) · [tuple.ts](day_09/tuple.ts) | — |
 | 10 | Array methods: `push`, `pop`, `shift`, `unshift`, `concat`, `slice`, `splice`, `indexOf`, `includes`, `toString` | [array-basic-methods.ts](day_10/array-basic-methods.ts) | — |
+| 11 | Advanced array methods: `forEach`, `map`, `filter`, `reduce`, `some`, `every`, `find` | [array-advance-methods.ts](day_11/array-advance-methods.ts) | — |
 
 ## Running the code
 
