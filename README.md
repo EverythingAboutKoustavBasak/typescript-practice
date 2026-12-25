@@ -21,6 +21,7 @@ Each folder holds one day of practice: a topic, working code and notes in the co
 | 11 | Advanced array methods: `forEach`, `map`, `filter`, `reduce`, `some`, `every`, `find` | [array-advance-methods.ts](day_11/array-advance-methods.ts) | — |
 | 12 | Strings: template literals, string methods (`length`, `toUpperCase`, `charAt`, `indexOf`, `substring`, `includes`, `startsWith`, `replace`, `split`, `trim`, `concat`), immutability | [string-methods.ts](day_12/string-methods.ts) | [Arrays & Strings Quiz](day_12/Quiz%2Bon%2BArrays%2B%26%2BStrings.pdf) |
 | 13 | Objects: object literals, inline types, `type` aliases, intersection types, classes with constructors and methods | [object-demo.ts](day_13/object-demo.ts) | — |
+| 14 | Classes: `readonly`, optional and `static` members, method and constructor overloading | [student-class-demo.ts](day_14/student-class-demo.ts) · [overloading-demo.ts](day_14/overloading-demo.ts) | — |
 
 ## Running the code
 
