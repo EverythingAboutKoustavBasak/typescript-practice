@@ -25,16 +25,20 @@ Each folder holds one day of practice: a topic, working code and notes in the co
 
 ## Running the code
 
-You need [Node.js](https://nodejs.org/) and [TypeScript](https://www.typescriptlang.org/).
-
-Run a file (Node.js 22.18 or later runs `.ts` files directly):
+You need [Node.js](https://nodejs.org/). Install [TypeScript](https://www.typescriptlang.org/) and [tsx](https://tsx.is/) once:
 
 ```bash
-node day_02/variablesDemo.ts
+npm install -g typescript tsx
+```
+
+Run a file:
+
+```bash
+tsx day_14/student-class-demo.ts
 ```
 
 Check a file for type errors without running it:
 
 ```bash
-tsc --noEmit day_02/variablesDemo.ts
+tsc --noEmit day_14/student-class-demo.ts
 ```
