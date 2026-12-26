@@ -22,6 +22,7 @@ Each folder holds one day of practice: a topic, working code and notes in the co
 | 12 | Strings: template literals, string methods (`length`, `toUpperCase`, `charAt`, `indexOf`, `substring`, `includes`, `startsWith`, `replace`, `split`, `trim`, `concat`), immutability | [string-methods.ts](day_12/string-methods.ts) | [Arrays & Strings Quiz](day_12/Quiz%2Bon%2BArrays%2B%26%2BStrings.pdf) |
 | 13 | Objects: object literals, inline types, `type` aliases, intersection types, classes with constructors and methods | [object-demo.ts](day_13/object-demo.ts) | — |
 | 14 | Classes: `readonly`, optional and `static` members, method and constructor overloading | [student-class-demo.ts](day_14/student-class-demo.ts) · [overloading-demo.ts](day_14/overloading-demo.ts) | — |
+| 15 | Inheritance: `extends`, method overriding, `super`; access modifiers `public`, `protected`, `private` | [inheritance-demo.ts](day_15/inheritance-demo.ts) · [super-keyword.ts](day_15/super-keyword.ts) · [access-modifiers.ts](day_15/access-modifiers.ts) | — |
 
 ## Running the code
 
