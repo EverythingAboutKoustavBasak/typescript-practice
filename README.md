@@ -23,6 +23,7 @@ Each folder holds one day of practice: a topic, working code and notes in the co
 | 13 | Objects: object literals, inline types, `type` aliases, intersection types, classes with constructors and methods | [object-demo.ts](day_13/object-demo.ts) | — |
 | 14 | Classes: `readonly`, optional and `static` members, method and constructor overloading | [student-class-demo.ts](day_14/student-class-demo.ts) · [overloading-demo.ts](day_14/overloading-demo.ts) | — |
 | 15 | Inheritance: `extends`, method overriding, `super`; access modifiers `public`, `protected`, `private` | [inheritance-demo.ts](day_15/inheritance-demo.ts) · [super-keyword.ts](day_15/super-keyword.ts) · [access-modifiers.ts](day_15/access-modifiers.ts) | — |
+| 16 | Interfaces: optional and `readonly` properties, methods, `extends`, `implements`; notes on interface vs `type` vs class vs abstract class | [interface-demo.ts](day_16/interface-demo.ts) | — |
 
 ## Running the code
 
